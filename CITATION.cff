@@ -1,0 +1,37 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "日下玉眼一流（RB00002091） / Kusaka gyokugan ichiryū: Transcription Dataset",
+  "message": "If you use this dataset, cite its fixed version and identify the source manuscript.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "date-released": "2026-11-26",
+  "url": "https://github.com/poplolioi11/kusaka-gyokugan-ichiryu/releases/tag/v0.1.0",
+  "repository-code": "https://github.com/poplolioi11/kusaka-gyokugan-ichiryu",
+  "abstract": "Kusaka gyokugan ichiryū is a Japanese ophthalmology manuscript in the Fujikawa Collection at Kyoto University (RB00002091), catalogued under the author 朝倉信明. It contains a transmission account, historical formulas, and labelled drawings of eyes and instruments. The colophon records Bunsei 3 (1820). The manuscript offers evidence for studying how ophthalmic knowledge was transmitted through text, images, and captions in Edo-period Japan. The dataset maps to 16 official images, including 5 images bearing the main text, and provides JSON, TXT, TEI, and an item-level review ledger. Eye drawings, instrument drawings, and writing on binding papers retain their separate locations in the official images. The AI-reviewed edition records 182 unresolved comparison items in the primary review. Full human collation is outstanding.",
+  "keywords": [
+    "日本醫學史",
+    "江戶眼科",
+    "古籍寫本",
+    "眼科圖像",
+    "歷史醫療器具",
+    "裝幀紙墨書",
+    "富士川文庫",
+    "Japanese medical history",
+    "Edo-period ophthalmology",
+    "medical manuscripts",
+    "eye diagrams",
+    "historical ophthalmic instruments",
+    "binding papers",
+    "manuscript transcription",
+    "Literary Chinese and Japanese",
+    "TEI"
+  ]
+}
