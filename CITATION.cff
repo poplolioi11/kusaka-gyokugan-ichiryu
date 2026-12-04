@@ -1,9 +1,8 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "日下玉眼一流（京都大學藏本 RB00002091）轉錄 / Kusaka gyokugan ichiryū: Transcription of the Kyoto University Manuscript",
-  "message": "If you use this dataset, cite its fixed version and identify the source manuscript.",
-  "version": "0.1.0",
+  "title": "日下玉眼一流(京都大學 RB00002091,寫本)轉錄 / Kusaka gyokugan ichiryū: Transcription",
+  "version": "0.2.0",
   "authors": [
     {
       "family-names": "Chu",
@@ -12,31 +11,45 @@
       "website": "https://github.com/poplolioi11"
     }
   ],
-  "date-released": "2026-11-26",
-  "url": "https://github.com/poplolioi11/kusaka-gyokugan-ichiryu/releases/tag/v0.1.0",
-  "repository-code": "https://github.com/poplolioi11/kusaka-gyokugan-ichiryu",
-  "abstract": "Kusaka gyokugan ichiryū is an ophthalmology manuscript from the Fujikawa Collection of Kyoto University Library (RB00002091), catalogued under the author 朝倉信明. Its transmission account, labelled drawings of eyes and instruments, and medical text document how ophthalmic knowledge circulated in Edo-period Japan. The manuscript has an 1820 copying note. The dataset covers 16 images and retains 182 unresolved review items.",
+  "message": "請引用作品版本並附原圖位置。 Cite the edition and source canvas.",
+  "url": "https://github.com/poplolioi11/kusaka-gyokugan-ichiryu/releases/tag/v0.2.0",
+  "abstract": "Kusaka gyokugan ichiryū is held by the Fujikawa Collection of Kyoto University Library (RB00002091). This Japanese ophthalmological manuscript includes the identification of eye disorders, diagrams and labels for instruments. It supports research on the history of ophthalmology and the transmission of illustrated medical knowledge. This AI-assisted edition covers all 16 source images with 230 linked units in reading and column TXT, JSON and TEI P5. Uncertain readings are marked. It has not undergone expert review.",
   "keywords": [
     "醫學史",
     "History of Medicine",
     "日本醫學史",
     "History of Japanese Medicine",
+    "漢文訓讀",
+    "Kanbun Kundoku",
+    "日本醫學",
+    "Japanese Medicine",
+    "醫學寫本",
+    "Medical Manuscripts",
     "眼科",
     "Ophthalmology",
     "眼科史",
     "History of Ophthalmology",
-    "江戶時代",
-    "Edo Period",
-    "醫學圖像",
-    "Medical Illustration",
-    "歷史醫療器具",
-    "Historical Medical Instruments",
-    "古籍寫本",
-    "Manuscripts",
-    "裝幀紙",
-    "Binding Paper",
+    "醫療器具",
+    "Medical Instruments",
     "日下玉眼一流",
     "Kusaka gyokugan ichiryū",
     "RB00002091"
-  ]
+  ],
+  "references": [
+    {
+      "type": "data",
+      "title": "日下玉眼一流（RB00002091） / Kusaka gyokugan ichiryū: Transcription Dataset",
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914",
+          "website": "https://github.com/poplolioi11"
+        }
+      ],
+      "version": "0.1.0",
+      "url": "https://github.com/poplolioi11/kusaka-gyokugan-ichiryu/releases/tag/v0.1.0"
+    }
+  ],
+  "repository-code": "https://github.com/poplolioi11/kusaka-gyokugan-ichiryu"
 }
