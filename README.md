@@ -9,3 +9,17 @@ Kusaka gyokugan ichiryū is held by the Fujikawa Collection of Kyoto University 
 [館方目錄](https://rmda.kulib.kyoto-u.ac.jp/item/rb00002091) · [IIIF 原圖 manifest](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002091/manifest.json) · [作品版本](https://github.com/poplolioi11/kusaka-gyokugan-ichiryu/releases/tag/v0.2.0) · [前版](https://github.com/poplolioi11/kusaka-gyokugan-ichiryu/releases/tag/v0.1.0)
 
 [本版完整封存包](https://github.com/poplolioi11/kusaka-gyokugan-ichiryu/releases/tag/v0.2.0) · [v0.1.0 固定舊版](https://github.com/poplolioi11/kusaka-gyokugan-ichiryu/releases/tag/v0.1.0)
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與引用 / Version and citation
+
+引用本次轉錄請使用 [v0.2.0 版本 DOI](https://doi.org/10.5281/zenodo.25220247)。查閱同一作品的歷次版本，請使用[全版本 DOI](https://doi.org/10.5281/zenodo.25220246)。
+
+Cite [v0.2.0](https://doi.org/10.5281/zenodo.25220247) for this transcription. The [series DOI](https://doi.org/10.5281/zenodo.25220246) links all versions.
+
+封包內的校驗清單適用於 [GitHub 固定發行包](https://github.com/poplolioi11/kusaka-gyokugan-ichiryu/releases/tag/v0.2.0)和 Zenodo 的同一份 ZIP。主分支的說明與引用資料會隨封存資訊更新。
+
+The checksums in the release apply to the identical ZIP on GitHub and Zenodo. Documentation and citation metadata on the main branch may be updated after archiving.
+
+<!-- ancient-archive-citation:end -->

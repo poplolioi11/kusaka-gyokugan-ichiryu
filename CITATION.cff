@@ -51,5 +51,13 @@
       "url": "https://github.com/poplolioi11/kusaka-gyokugan-ichiryu/releases/tag/v0.1.0"
     }
   ],
-  "repository-code": "https://github.com/poplolioi11/kusaka-gyokugan-ichiryu"
+  "repository-code": "https://github.com/poplolioi11/kusaka-gyokugan-ichiryu",
+  "doi": "10.5281/zenodo.25220247",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.25220246",
+      "description": "Zenodo series DOI for all versions"
+    }
+  ]
 }
